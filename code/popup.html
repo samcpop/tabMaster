@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <script src="popup.js" defer></script>
+    <style>
+      * {box-sizing: border-box; user-select:none;}
+      #set {display:flex;flex-direction:column;gap:6px;}
+      .method {height:30px;width:230px;border-radius:6px;overflow:hidden;
+        display:flex; padding:6px 10px;
+        cursor:pointer;
+        /*background:red;*/
+        /*background:rgb(240,240,240);*/
+      }
+      .method:first-child {background:rgb(245,245,245);}
+      .method:not(:first-child) {background:rgb(245,245,245);
+        /*cursor:pointer;*/
+      }
+      /*.label:first-child {pointer-events:none;}*/
+      /*.shortcut:first-child {cursor:pointer !important;}*/
+      .method:not(:first-child):hover {background:rgb(240,240,240);}
+      .label, .shortcut {height:100%;display:flex;align-items:center;}
+      .label {flex:1;
+        /*background:blue;*/
+      }
+      .shortcut {
+        opacity:0.35;
+        /*background:green;*/
+      }
+      .shortcut:hover{color:rgb(104,21,236);opacity:1;
+        /*font-weight:600;*/
+      }
+      
+    </style>
+  </head>
+  <body>
+    
+    <div id='set'>
+      <div class='method'>
+        <div class='label'><span></span></div>
+        <div class='shortcut'><span></span></div>
+      </div>
+      <div class='method'>
+        <div class='label'><span>Stop tab</span></div>
+        <div class='shortcut'><span></span></div>
+      </div>
+      <div class='method'>
+        <div class='label'><span>Stop window</span></div>
+        <div class='shortcut'><span></span></div>
+      </div>
+      <div class='method'>
+        <div class='label'><span>Stop other windows</span></div>
+        <div class='shortcut'><span></span></div>
+      </div>
+    </div>
+
+
+
+    <!-- <a id="shortcuts-link" href="#" style="
+      display: block;
+      font-size: 12px;
+      color: #2563eb;
+      text-decoration: none;
+      text-align: center;
+    ">Change keyboard shortcuts →</a> -->
+  </body>
+</html>

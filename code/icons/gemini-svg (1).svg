@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Rounded Purple Square Background -->
+  <rect width="128" height="128" rx="28" fill="#6312FF" />
+  
+  <!-- Stylized Sharp 'M' -->
+  <path d="M 33 93 L 33 35 L 47 35 L 64 74 L 81 35 L 95 35 L 95 93 L 83 93 L 83 48 L 68 83 L 60 83 L 45 48 L 45 93 Z" fill="#FFFFFF" />
+</svg>
